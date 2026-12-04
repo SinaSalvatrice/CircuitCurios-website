@@ -5,7 +5,9 @@
   'use strict';
   const init = () => {
     // In der Editor-Vorschau keine Bedienelemente in die exportierte Leinwand mischen.
-    if (window.CC_EDITOR_MODE === true || new URLSearchParams(location.search).has('cceditor')) return;
+    const editorPreview = document.documentElement.hasAttribute('data-cc-template-editor-world-switch');
+    if (!editorPreview && (window.CC_EDITOR_MODE === true || new URLSearchParams(location.search).has('cceditor'))) return;
+    if (document.querySelector('.cc-world-switch')) return;
     const clocks = document.documentElement.dataset.ccWorld === 'uhren' ||
       /(?:^|\/)uhren(?:\/|$)/i.test(location.pathname);
     const prefix = clocks ? '../' : '';
@@ -15,7 +17,7 @@
       { label: 'Entstehung', href: './entstehung.html', id: 'entstehung.html' }
     ];
 
-    if (clocks) {
+    if (clocks && !editorPreview) {
       const nav = document.querySelector('.cc-clock-header .navigation');
       if (nav) {
         const current = location.pathname.split('/').pop() || 'index.html';
@@ -55,10 +57,15 @@
         a.className = 'is-active';
         a.setAttribute('aria-current', 'page');
       }
+      if (editorPreview) {
+        a.tabIndex = -1;
+        a.setAttribute('aria-disabled', 'true');
+        a.addEventListener('click', event => event.preventDefault());
+      }
       switcher.appendChild(a);
     });
-    const clockHeader = clocks && document.querySelector('.cc-clock-header .header-inner');
-    (clockHeader || document.body).appendChild(switcher);
+    if (!document.querySelector('[data-cc-world-switch-component]')) document.body.appendChild(switcher);
+    if (editorPreview) return;
 
     // Nur Uhren-Vorlagen haben hier einen Platzhalter. Auf den bestehenden
     // Schmuck-Exportseiten bleibt der vorhandene Footer unverändert.
