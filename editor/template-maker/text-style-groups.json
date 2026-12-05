@@ -93,8 +93,8 @@
     "text-style-8": {
       "name": "lange beschreibung",
       "style": {
-        "fontFamily": "Walkway",
-        "fontWeight": 200,
+        "fontFamily": "Walkway Condensed",
+        "fontWeight": 600,
         "letterSpacing": 3.18
       },
       "styleExplicit": true,
