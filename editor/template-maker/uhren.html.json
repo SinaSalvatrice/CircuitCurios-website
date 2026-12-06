@@ -3621,6 +3621,101 @@
         "typeGroup": "Ring",
         "typeVariant": "schmal"
       }
+    },
+    "disclaimer_mockup_ai_model": {
+      "name": "Mockup – KI-Modelfigur",
+      "kind": "custom",
+      "number": "",
+      "fields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Digitale Produktvisualisierung mit KI-generierter Modelfigur und realer Produktfotografie.",
+        "text_en": "Digital product visualization using an AI-generated model and actual product photography."
+      },
+      "sourceFields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Digitale Produktvisualisierung mit KI-generierter Modelfigur und realer Produktfotografie.",
+        "text_en": "Digital product visualization using an AI-generated model and actual product photography."
+      }
+    },
+    "disclaimer_mockup_reconstruction": {
+      "name": "Mockup – digitale Rekonstruktion",
+      "kind": "custom",
+      "number": "",
+      "fields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Digitale Produktvisualisierung auf Basis realer Produktkonturen und Materialfotografien. Die Modelfigur ist KI-generiert.",
+        "text_en": "Digital product visualization based on actual product outlines and material photography. The model is AI-generated."
+      },
+      "sourceFields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Digitale Produktvisualisierung auf Basis realer Produktkonturen und Materialfotografien. Die Modelfigur ist KI-generiert.",
+        "text_en": "Digital product visualization based on actual product outlines and material photography. The model is AI-generated."
+      }
+    },
+    "disclaimer_technical": {
+      "name": "Technische Infografik",
+      "kind": "custom",
+      "number": "",
+      "fields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Technische Produktvisualisierung auf Basis realer Produktdaten und Bauteilgeometrien. Schematische Darstellung.",
+        "text_en": "Technical product visualization based on actual product data and component geometry. Schematic illustration."
+      },
+      "sourceFields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Technische Produktvisualisierung auf Basis realer Produktdaten und Bauteilgeometrien. Schematische Darstellung.",
+        "text_en": "Technical product visualization based on actual product data and component geometry. Schematic illustration."
+      }
+    },
+    "disclaimer_ai_illustration": {
+      "name": "KI-gestützte Illustration",
+      "kind": "custom",
+      "number": "",
+      "fields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "KI-gestützte Illustration auf Basis realer Produktfotografien.",
+        "text_en": "AI-assisted illustration based on actual product photography."
+      },
+      "sourceFields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "KI-gestützte Illustration auf Basis realer Produktfotografien.",
+        "text_en": "AI-assisted illustration based on actual product photography."
+      }
+    },
+    "disclaimer_room": {
+      "name": "Raum-Mockup",
+      "kind": "custom",
+      "number": "",
+      "fields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Digitale Produktvisualisierung. Die Darstellung dient der Veranschaulichung; Größen und Farben können abweichen.",
+        "text_en": "Digital product visualization for illustrative purposes; size and colors may vary."
+      },
+      "sourceFields": {
+        "category": "Disclaimer",
+        "module": "Listings",
+        "textType": "Disclaimer",
+        "text": "Digitale Produktvisualisierung. Die Darstellung dient der Veranschaulichung; Größen und Farben können abweichen.",
+        "text_en": "Digital product visualization for illustrative purposes; size and colors may vary."
+      }
     }
   },
   "activeTextSnippet": "tektonik",
@@ -3712,6 +3807,15 @@
       "family": "Walkway UltraCondensed Semi",
       "assets": [
         "library://fonts/walkway/Walkway UltraCondensed Semi.ttf"
+      ]
+    },
+    {
+      "family": "Walkway Condensed",
+      "assets": [
+        "library://fonts/Walkway Condensed.ttf",
+        "library://fonts/walkway/Walkway Condensed Bold.ttf",
+        "library://fonts/walkway/Walkway Condensed SemiBold.ttf",
+        "library://fonts/walkway/Walkway Condensed.ttf"
       ]
     }
   ],
@@ -4851,8 +4955,8 @@
       "backgroundColor": "rgba(0,0,0,0)",
       "textColor": "rgb(209, 197, 185)",
       "fontSize": 19.4,
-      "fontWeight": 200,
-      "fontFamily": "Walkway",
+      "fontWeight": 600,
+      "fontFamily": "Walkway Condensed",
       "textStyleGroupId": "text-style-8",
       "archiveFamily": null,
       "archiveType": null,
