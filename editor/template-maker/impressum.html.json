@@ -2905,6 +2905,12 @@
         "library://fonts/ibmplex mono/IBMPlexMono-SemiBold.ttf",
         "library://fonts/ibmplex mono/IBMPlexMono-Thin.ttf"
       ]
+    },
+    {
+      "family": "Walkway UltraCondensed Semi",
+      "assets": [
+        "library://fonts/walkway/Walkway UltraCondensed Semi.ttf"
+      ]
     }
   ],
   "elements": [
@@ -5281,7 +5287,7 @@
       "id": "template-43",
       "type": "container",
       "x": 0.0,
-      "y": 0.0,
+      "y": -3.0000000000015916,
       "width": 1920.0,
       "height": 84.0,
       "text": "",
@@ -5384,7 +5390,7 @@
       "id": "template-36",
       "type": "container",
       "x": 0.0,
-      "y": 18.66666666666665,
+      "y": 15.666666666665016,
       "width": 1920.0,
       "height": 60.08621553884693,
       "text": "",
@@ -5487,7 +5493,7 @@
       "id": "template-37",
       "type": "text",
       "x": 129.0137844611524,
-      "y": 36.133333333333354,
+      "y": 33.13333333333186,
       "width": 276.1052631578947,
       "height": 40.72,
       "text": "CC CIRCUITCURIOS",
@@ -5584,13 +5590,13 @@
       "anchorX": "left",
       "anchorY": "top",
       "anchorReference": "auto",
-      "href": "index.html"
+      "href": "schmuck.html"
     },
     {
       "id": "template-38",
       "type": "text",
-      "x": 958.03,
-      "y": 33.466666666666654,
+      "x": 1012.03,
+      "y": 30.46666666666505,
       "width": 149.6400604248047,
       "height": 32.0,
       "text": "OBERFLÄCHEN",
@@ -5616,7 +5622,7 @@
       "textColor": "rgba(253,249,243,1)",
       "fontSize": 15.399999999999999,
       "fontWeight": 200,
-      "fontFamily": "IBMPlexMono",
+      "fontFamily": "Walkway UltraCondensed Semi",
       "textStyleGroupId": "text-style-2",
       "archiveFamily": null,
       "textAlign": "center",
@@ -5773,13 +5779,13 @@
       "anchorX": "left",
       "anchorY": "top",
       "anchorReference": "auto",
-      "href": "index.html"
+      "href": "schmuck.html"
     },
     {
       "id": "template-39",
       "type": "text",
       "x": 1245.75,
-      "y": 33.46666666666665,
+      "y": 30.466666666665176,
       "width": 183.6157059314954,
       "height": 40.72,
       "text": "PROZESS",
@@ -5805,7 +5811,7 @@
       "textColor": "rgba(253,249,243,1)",
       "fontSize": 15.399999999999999,
       "fontWeight": 200,
-      "fontFamily": "IBMPlexMono",
+      "fontFamily": "Walkway UltraCondensed Semi",
       "textStyleGroupId": "text-style-2",
       "archiveFamily": null,
       "textAlign": "center",
@@ -5968,7 +5974,7 @@
       "id": "template-40",
       "type": "text",
       "x": 1470.96,
-      "y": 33.46666666666665,
+      "y": 30.466666666665176,
       "width": 160.90793650793643,
       "height": 40.72,
       "text": "FORMEN",
@@ -5994,7 +6000,7 @@
       "textColor": "rgba(253,249,243,1)",
       "fontSize": 15.399999999999999,
       "fontWeight": 200,
-      "fontFamily": "IBMPlexMono",
+      "fontFamily": "Walkway UltraCondensed Semi",
       "textStyleGroupId": "text-style-2",
       "archiveFamily": null,
       "textAlign": "center",
@@ -6157,7 +6163,7 @@
       "id": "template-41",
       "type": "text",
       "x": 1650.31,
-      "y": 33.46666666666665,
+      "y": 30.466666666665176,
       "width": 127.48905597326635,
       "height": 40.72,
       "text": "ÜBER",
@@ -6183,7 +6189,7 @@
       "textColor": "rgba(253,249,243,1)",
       "fontSize": 15.399999999999999,
       "fontWeight": 200,
-      "fontFamily": "IBMPlexMono",
+      "fontFamily": "Walkway UltraCondensed Semi",
       "textStyleGroupId": "text-style-2",
       "archiveFamily": null,
       "textAlign": "center",
@@ -6345,9 +6351,9 @@
     {
       "id": "template-42",
       "type": "text",
-      "x": 1766.3528594212778,
-      "y": 33.466666666666654,
-      "width": 165.05326953748016,
+      "x": 1766.352859421278,
+      "y": 30.466666666665176,
+      "width": 153.6471405787222,
       "height": 40.72,
       "text": "SHOP",
       "textSnippetId": null,
@@ -6372,7 +6378,7 @@
       "textColor": "rgba(253,249,243,1)",
       "fontSize": 15.399999999999999,
       "fontWeight": 200,
-      "fontFamily": "IBMPlexMono",
+      "fontFamily": "Walkway UltraCondensed Semi",
       "textStyleGroupId": "text-style-2",
       "archiveFamily": null,
       "textAlign": "center",

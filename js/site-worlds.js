@@ -11,7 +11,7 @@
     const inClockFolder = /(?:^|\/)uhren(?:\/|$)/i.test(location.pathname);
     const clocks = inClockFolder ||
       document.documentElement.dataset.ccWorld === 'uhren' ||
-      /(?:^|\/)uhren\.html$/i.test(location.pathname);
+      /(?:^|\/)uhren(?:-[^/]+)?\.html$/i.test(location.pathname);
     const prefix = inClockFolder ? '../' : '';
     const pages = [
       { label: 'Start', href: './index.html', id: 'index.html' },
@@ -68,6 +68,36 @@
     });
     if (!document.querySelector('[data-cc-world-switch-component]')) document.body.appendChild(switcher);
     if (editorPreview) return;
+    // Responsive header uses the same labels, destinations and brand on every exported canvas.
+    // The editable design remains in the markup and is never suppressed in the editor.
+    const liveHeaderNodes = document.querySelectorAll('.cc-template-canvas [data-cc-live-header]');
+    if (liveHeaderNodes.length && !document.querySelector('.cc-responsive-header')) {
+      const header = document.createElement('header');
+      header.className = 'cc-responsive-header';
+      const brand = document.createElement('a');
+      brand.className = 'cc-brand';
+      brand.href = prefix + (clocks ? 'uhren.html' : 'schmuck.html');
+      brand.textContent = 'CC CIRCUITCURIOS';
+      const nav = document.createElement('nav');
+      nav.setAttribute('aria-label', 'Hauptnavigation');
+      const items = clocks
+        ? [['UHREN','uhren.html'],['MATERIALIEN','uhren/wanduhren.html'],['FORMEN','uhren/entstehung.html'],['SHOP','shop.html']]
+        : [['OBERFLÄCHEN','schmuck.html'],['PROZESS','prozess.html'],['FORMEN','formen.html'],['ÜBER','ueber.html'],['SHOP','shop.html']];
+      for (const [label, target] of items) {
+        const a = document.createElement('a');
+        a.textContent = label;
+        a.href = prefix + target;
+        if (location.pathname.endsWith('/' + target)) a.setAttribute('aria-current','page');
+        nav.appendChild(a);
+      }
+      header.append(brand, nav);
+      const main = document.querySelector('main.cc-template-page');
+      if (main) {
+        main.before(header);
+        document.documentElement.dataset.ccLiveHeader = '1';
+      }
+    }
+
 
     // Nur Uhren-Vorlagen haben hier einen Platzhalter. Auf den bestehenden
     // Schmuck-Exportseiten bleibt der vorhandene Footer unverändert.

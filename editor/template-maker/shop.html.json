@@ -5461,7 +5461,7 @@
       "anchorX": "left",
       "anchorY": "top",
       "anchorReference": "auto",
-      "href": "index.html"
+      "href": "schmuck.html"
     },
     {
       "id": "group-19",
@@ -35518,7 +35518,7 @@
       "id": "template-633",
       "type": "container",
       "x": 0.0,
-      "y": -3.0000000000001137,
+      "y": -3.0000000000015916,
       "width": 1920.0,
       "height": 84.0,
       "text": "",
@@ -35630,7 +35630,7 @@
       "id": "template-634",
       "type": "container",
       "x": 0.0,
-      "y": 15.666666666666494,
+      "y": 15.666666666665016,
       "width": 1920.0,
       "height": 60.08621553884693,
       "text": "",
@@ -35742,7 +35742,7 @@
       "id": "template-635",
       "type": "text",
       "x": 129.0137844611524,
-      "y": 33.13333333333334,
+      "y": 33.13333333333186,
       "width": 276.1052631578947,
       "height": 40.72,
       "text": "CC CIRCUITCURIOS",
@@ -35848,13 +35848,13 @@
       "anchorX": "left",
       "anchorY": "top",
       "anchorReference": "auto",
-      "href": "index.html"
+      "href": "schmuck.html"
     },
     {
       "id": "template-636",
       "type": "text",
       "x": 1012.03,
-      "y": 30.466666666666526,
+      "y": 30.46666666666505,
       "width": 149.6400604248047,
       "height": 32.0,
       "text": "OBERFLÄCHEN",
@@ -35975,7 +35975,7 @@
           "id": "action-32",
           "type": "openInternal",
           "enabled": true,
-          "target": "index.html",
+          "target": "schmuck.html",
           "presentation": "navigate",
           "componentPath": null,
           "floating": {
@@ -36050,13 +36050,13 @@
       "anchorX": "left",
       "anchorY": "top",
       "anchorReference": "auto",
-      "href": "index.html"
+      "href": "schmuck.html"
     },
     {
       "id": "template-637",
       "type": "text",
       "x": 1245.75,
-      "y": 30.466666666666654,
+      "y": 30.466666666665176,
       "width": 183.6157059314954,
       "height": 40.72,
       "text": "PROZESS",
@@ -36258,7 +36258,7 @@
       "id": "template-638",
       "type": "text",
       "x": 1470.96,
-      "y": 30.466666666666654,
+      "y": 30.466666666665176,
       "width": 160.90793650793643,
       "height": 40.72,
       "text": "FORMEN",
@@ -36460,7 +36460,7 @@
       "id": "template-639",
       "type": "text",
       "x": 1650.31,
-      "y": 30.466666666666654,
+      "y": 30.466666666665176,
       "width": 127.48905597326635,
       "height": 40.72,
       "text": "ÜBER",
@@ -36662,7 +36662,7 @@
       "id": "template-640",
       "type": "text",
       "x": 1766.352859421278,
-      "y": 30.466666666666654,
+      "y": 30.466666666665176,
       "width": 153.6471405787222,
       "height": 40.72,
       "text": "SHOP",

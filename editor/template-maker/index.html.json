@@ -3716,6 +3716,36 @@
         "typeGroup": "Ring",
         "typeVariant": "schmal"
       }
+    },
+    "form_form-ring-verstellbarer-bandring": {
+      "name": "Verstellbarer Bandring – S/M/L",
+      "kind": "form",
+      "formId": "form-ring-verstellbarer-bandring",
+      "number": "",
+      "fields": {
+        "name": "Verstellbarer Bandring – S/M/L",
+        "title": "VERSTELLBARER BANDRING – S/M/L",
+        "typeId": "ring",
+        "formFamily": "Bandring",
+        "formVariant": "Offen / verstellbar",
+        "finishedDimensions": "S: 52 mm Zuschnitt – Ringgröße 50–55\nM: 57 mm Zuschnitt – Ringgröße 55–60\nL: 62 mm Zuschnitt – Ringgröße 60–65",
+        "productionTechnique": "Materialzuschnitt bei ca. 1 mm Stärke: S 52 mm, M 57 mm, L 62 mm. Offen rund formen, Kanten entgraten; finished fit kontrollieren.",
+        "textureNotes": "",
+        "notes": "Richtwerte bei ca. 1 mm Materialstärke, offen und verstellbar. Öffnung ungefähr 1–6 mm, abhängig von tatsächlicher Biegung und Passform. Die Ringgröße bezeichnet den Innenumfang, nicht die Zuschnittlänge. Ersten fertigen Ring jeder Größe am Ringmaßstab prüfen; bei Bedarf geringfügig nachjustieren.",
+        "principle": "Offener, individuell anpassbarer Bandring in drei Grundgrößen."
+      },
+      "sourceFields": {
+        "name": "Verstellbarer Bandring – S/M/L",
+        "title": "VERSTELLBARER BANDRING – S/M/L",
+        "typeId": "ring",
+        "formFamily": "Bandring",
+        "formVariant": "Offen / verstellbar",
+        "finishedDimensions": "S: 52 mm Zuschnitt – Ringgröße 50–55\nM: 57 mm Zuschnitt – Ringgröße 55–60\nL: 62 mm Zuschnitt – Ringgröße 60–65",
+        "productionTechnique": "Materialzuschnitt bei ca. 1 mm Stärke: S 52 mm, M 57 mm, L 62 mm. Offen rund formen, Kanten entgraten; finished fit kontrollieren.",
+        "textureNotes": "",
+        "notes": "Richtwerte bei ca. 1 mm Materialstärke, offen und verstellbar. Öffnung ungefähr 1–6 mm, abhängig von tatsächlicher Biegung und Passform. Die Ringgröße bezeichnet den Innenumfang, nicht die Zuschnittlänge. Ersten fertigen Ring jeder Größe am Ringmaßstab prüfen; bei Bedarf geringfügig nachjustieren.",
+        "principle": "Offener, individuell anpassbarer Bandring in drei Grundgrößen."
+      }
     }
   },
   "activeTextSnippet": "tektonik",
@@ -22827,7 +22857,7 @@
       "anchorY": "top",
       "anchorReference": "auto",
       "viewportFixed": false,
-      "href": "index.html"
+      "href": "schmuck.html"
     },
     {
       "id": "template-678",
@@ -22954,7 +22984,7 @@
           "id": "action-2",
           "type": "openInternal",
           "enabled": true,
-          "target": "index.html",
+          "target": "schmuck.html",
           "presentation": "navigate",
           "componentPath": null,
           "floating": {
@@ -23030,7 +23060,7 @@
       "anchorY": "top",
       "anchorReference": "auto",
       "viewportFixed": false,
-      "href": "index.html"
+      "href": "schmuck.html"
     },
     {
       "id": "template-679",
