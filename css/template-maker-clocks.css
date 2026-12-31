@@ -83,57 +83,78 @@
   font-display: swap;
 }
 @font-face {
-  font-family: 'IBMPlexMono';
-  src: url('../images/template-maker/fonts/IBMPlexMono-7.ttf') format('truetype');
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'IBMPlexMono';
-  src: url('../images/template-maker/fonts/IBMPlexMono-8.ttf') format('truetype');
-  font-style: normal;
-  font-weight: 200;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'IBMPlexMono';
-  src: url('../images/template-maker/fonts/IBMPlexMono-9.ttf') format('truetype');
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'IBMPlexMono';
-  src: url('../images/template-maker/fonts/IBMPlexMono-10.ttf') format('truetype');
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'IBMPlexMono';
-  src: url('../images/template-maker/fonts/IBMPlexMono-11.ttf') format('truetype');
+  font-family: 'Urbanist';
+  src: url('../images/template-maker/fonts/Urbanist-0.ttf') format('truetype');
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
-  font-family: 'IBMPlexMono';
-  src: url('../images/template-maker/fonts/IBMPlexMono-12.ttf') format('truetype');
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-0.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-1.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-2.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-3.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-4.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-5.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-6.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-7.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Walkway';
+  src: url('../images/template-maker/fonts/Walkway-8.ttf') format('truetype');
   font-style: normal;
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
-  font-family: 'IBMPlexMono';
-  src: url('../images/template-maker/fonts/IBMPlexMono-13.ttf') format('truetype');
-  font-style: normal;
-  font-weight: 100;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Urbanist';
-  src: url('../images/template-maker/fonts/Urbanist-0.ttf') format('truetype');
+  font-family: 'Walkway UltraCondensed Semi';
+  src: url('../images/template-maker/fonts/Walkway-UltraCondensed-Semi-0.ttf') format('truetype');
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -162,13 +183,6 @@
 @font-face {
   font-family: 'Walkway Condensed';
   src: url('../images/template-maker/fonts/Walkway-Condensed-3.ttf') format('truetype');
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Walkway UltraCondensed Semi';
-  src: url('../images/template-maker/fonts/Walkway-UltraCondensed-Semi-0.ttf') format('truetype');
   font-style: normal;
   font-weight: 400;
   font-display: swap;
